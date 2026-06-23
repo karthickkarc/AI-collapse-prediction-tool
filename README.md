@@ -1,0 +1,1 @@
+# AI-collapse-prediction-tool
